@@ -7,10 +7,10 @@ authors:
     given-names: "Pooja Rani"
     orcid: "https://orcid.org/0000-0003-2471-4967"
     affiliation: "Independent Researcher, formerly Vanderbilt University Medical Center"
-version: "0.1.0"
-date-released: "2026-12-30"
+version: "0.1.2"
+date-released: "2027-01-01"
 url: "https://prm33.github.io/ColonoscopyScoringTool/"
-# doi: "[ADD ZENODO VERSION DOI AFTER FIRST RELEASE - DO NOT INVENT]"
+doi: "10.5281/zenodo.25857329"
 repository-code: "https://github.com/PRM33/ColonoscopyScoringTool"
 license: MIT
 abstract: >-
