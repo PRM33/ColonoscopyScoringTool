@@ -10,7 +10,7 @@ image/video data and the tool examines it against the previous dataset for
 that section and returns a score with confidence, so scoring does not need
 long hours of manual analysis. The researcher confirms or edits the score.
 
-> **Status: prototype (v0.1.0, 30 December 2026).** Human model is ready for
+> **Status: prototype (v0.1.2, 1 January 2027).** Human model is ready for
 > pilot evaluation. Mouse model is a proof of concept and is **not yet
 > reliable on data from a new lab** — see accuracy below. This tool does not
 > replace expert scoring.
@@ -20,8 +20,9 @@ This is a separate tool. It is not part of
 
 ## Links
 - Repository: https://github.com/PRM33/ColonoscopyScoringTool
-- Release v0.1.0: https://github.com/PRM33/ColonoscopyScoringTool/releases/tag/v0.1.0
-- Web page: https://prm33.github.io/ColonoscopyScoringTool/
+- Release v0.1.2: https://github.com/PRM33/ColonoscopyScoringTool/releases/tag/v0.1.2
+- DOI: https://doi.org/10.5281/zenodo.25857329
+-  Web page: https://prm33.github.io/ColonoscopyScoringTool/
 - JOSS preparation: [`JOSS_READY.md`](JOSS_READY.md) (not submitted)
 
 ## Two sections, no mixing
