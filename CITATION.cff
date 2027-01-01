@@ -6,7 +6,7 @@ authors:
   - family-names: "Mina"
     given-names: "Pooja Rani"
     orcid: "https://orcid.org/0000-0003-2471-4967"
-    affiliation: "Independent Researcher, formerly Vanderbilt University Medical Center"
+    affiliation: "Independent Researcher"
 version: "0.1.2"
 date-released: "2027-01-01"
 url: "https://prm33.github.io/ColonoscopyScoringTool/"
