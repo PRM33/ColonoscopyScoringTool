@@ -11,7 +11,7 @@ authors:
     orcid: 0000-0003-2471-4967
     affiliation: 1
 affiliations:
- - name: "Independent Researcher, formerly Vanderbilt University Medical Center"
+ - name: "Independent Researcher"
    index: 1
 date: 1 January 2027
 bibliography: paper.bib
