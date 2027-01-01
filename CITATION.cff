@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use the Colonoscopy Scoring Tool, please cite it as below."
+title: "Colonoscopy Scoring Tool: separate mouse and human colonoscopy image scoring from raw image and video data"
+type: software
+authors:
+  - family-names: "Mina"
+    given-names: "Pooja Rani"
+    orcid: "https://orcid.org/0000-0003-2471-4967"
+    # affiliation: "[CONFIRM AFFILIATION BEFORE RELEASE]"
+version: "0.1.0"
+date-released: "2026-12-30"
+url: "https://prm33.github.io/ColonoscopyScoringTool/"
+# doi: "[ADD ZENODO VERSION DOI AFTER FIRST RELEASE - DO NOT INVENT]"
+repository-code: "https://github.com/PRM33/ColonoscopyScoringTool"
+license: MIT
+abstract: >-
+  A prototype colonoscopy scoring tool with two separate sections, mouse and
+  human, with data and models never mixed. A researcher uploads raw
+  colonoscopy images or video and receives a predicted score with confidence
+  to confirm or edit, instead of long manual analysis. Human model: 85.7%
+  held-out binary accuracy on a 697-image LIMUC subset (90/10 split).
+  Mouse model: 70.4% leave-one-out on 27 CC BY literature panels and 48.1%
+  leave-one-paper-out, labelled prototype only.
+keywords:
+  - colonoscopy
+  - murine endoscopy
+  - colitis
+  - Mayo endoscopic score
+  - MEICS
+  - inflammatory bowel disease
+  - image scoring
