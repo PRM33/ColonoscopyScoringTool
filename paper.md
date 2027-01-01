@@ -13,7 +13,7 @@ authors:
 affiliations:
  - name: "Independent Researcher, formerly Vanderbilt University Medical Center"
    index: 1
-date: 30 December 2026
+date: 1 January 2027
 bibliography: paper.bib
 ---
 
@@ -71,13 +71,13 @@ Mouse output follows Kodani-style subscores with decimal identifier and
 tumour mapping, confirmed by the user. Human output is Mayo 0--3 with
 binary normal/mild versus moderate--severe probability. Training scripts,
 manifest, results and licences are in the repository:
-https://github.com/PRM33/ColonoscopyScoringTool (release v0.1.0:
-https://github.com/PRM33/ColonoscopyScoringTool/releases/tag/v0.1.0 ;
+https://github.com/PRM33/ColonoscopyScoringTool (release v0.1.2:
+https://github.com/PRM33/ColonoscopyScoringTool/releases/tag/v0.1.2 ;
 Pages: https://prm33.github.io/ColonoscopyScoringTool/).
 
 # Research impact statement
 
-This is a first public release (v0.1.0, 30 December 2026). No external
+This is a first public release (v0.1.2, 1 January 2027). No external
 research use or citations are claimed yet. Its intended impact is to save
 researcher time in first-pass colonoscopy scoring and to provide an open,
 honest benchmark showing that human scoring is pilot-ready while mouse
