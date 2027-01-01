@@ -11,7 +11,7 @@ authors:
     orcid: 0000-0003-2471-4967
     affiliation: 1
 affiliations:
- - name: "[CONFIRM AFFILIATION BEFORE SUBMISSION]"
+ - name: "Independent Researcher, formerly Vanderbilt University Medical Center"
    index: 1
 date: 30 December 2026
 bibliography: paper.bib
@@ -85,10 +85,9 @@ scoring needs larger scored datasets.
 
 # AI usage disclosure
 
-[CONFIRM BEFORE SUBMISSION: disclose any generative-AI assistance used in
-software development, documentation and paper drafting, as required by
-JOSS. The author is responsible for all scientific claims, data licences
-and validation.]
+Generative AI assistance was used in software development, documentation
+and drafting of this paper. The author is responsible for all scientific
+claims, data licences and validation.
 
 # Results
 

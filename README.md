@@ -2,6 +2,8 @@
 
 **Author: Pooja Rani Mina** ([ORCID 0000-0003-2471-4967](https://orcid.org/0000-0003-2471-4967))
 
+Independent Researcher, formerly Vanderbilt University Medical Center
+
 A scoring tool for colonoscopy images and videos with **two separate
 sections — mouse and human**. A researcher feeds in raw colonoscopy
 image/video data and the tool examines it against the previous dataset for
